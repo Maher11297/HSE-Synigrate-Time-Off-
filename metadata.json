@@ -1,0 +1,7 @@
+{
+  "name": "Odoo Leave Manager",
+  "description": "A comprehensive mobile-first leave management system with employee, manager, and administrator views, featuring real-time synchronization and AI-assisted conflict detection.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
